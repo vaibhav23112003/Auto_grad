@@ -1,0 +1,5 @@
+config.bat
+node_modules
+.DS_Store
+backend/ai-assistance-454719-f0e86c50f61a.json
+*service-account*.json
